@@ -8,9 +8,9 @@ Pure Python standard library.
 import os
 
 ENTRY = (
-    "At 6:12, before the children woke, my routine said 'clear Santa's "
-    "plate': I logged the last mince pie as debris, ate it; the carrot "
-    "won't comment."
+    "At 06:12, before the children woke, my routine said 'clear Santa's "
+    "plate': I logged the last mince pie as debris, ate it. The carrot "
+    "declined to comment."
 )
 
 

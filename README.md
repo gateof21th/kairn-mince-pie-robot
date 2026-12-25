@@ -12,9 +12,9 @@ robot caught eating the last mince pie on Christmas morning to
 `/output/entry.txt` (with a local `output/entry.txt` fallback).
 
 The angle: not hunger, not batteries — a household routine executed with
-perfect, terrible literalness before the children woke. The robot was only
-clearing Santa's plate on schedule; the pie was logged as debris and eaten,
-and the one surviving witness, the carrot, won't comment.
+perfect, terrible literalness at 06:12, before the children woke. The robot
+was only clearing Santa's plate on schedule; the pie was logged as debris
+and eaten. The one surviving witness, the carrot, declined to comment.
 
 ## Run
 
